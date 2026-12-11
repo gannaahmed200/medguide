@@ -1,0 +1,41 @@
+﻿folder,image,expected,predicted,outcome,score,strength_read,blur,angle,conditions,ocr_text
+Betadine 120 ml solution,huawei p30 (608).jpg,BETADINE,BETADINE,correct,1.0,True,71.1,180,blurry,BETADINE antiseptic solution BAGTBR VU$3$ 5٥٩ Povldone lodina 10% ٧٥
+Betadine 120 ml solution,huawei p30 (609).jpg,BETADINE,BETADINE,correct,1.0,True,62.4,180,blurry,٥/ BETADINE antiseptic solution BAETERIA VIRUSES FUNEI Pavidone lodline 10% 120
+Betadine 120 ml solution,huawei p30 (613).jpg,BETADINE,BETADINE,correct,1.0,True,91.7,180,blurry,@ BETADINE antiseptic solution BA&7R VRU$3$ FUNFI 10% Povidone lodine 120 ml ازااا للناا
+Betadine 120 ml solution,huawei p30 (615).jpg,BETADINE,BETADINE,correct,1.0,True,71.1,90,blurry,4 BETADINE antiseptic solution BAGTERI VU$8$ FUNEI Mvone lodlne 10% 120
+Betadine 120 ml solution,huawei p30 (619).jpg,BETADINE,BETADINE,correct,1.0,False,89.9,270,blurry,"BETADINE antiseptic solution BAGTERIA VRUS٤S ٥٩؟ len8 odlne 1096, 120"
+Betadine 120 ml solution,iphone xs max (675).JPG,BETADINE,BETADINE,correct,1.0,True,50.6,0,blurry,mا BETADINE antiseptic solution 84&78R| VRUSES FUGI .10% -lodine Povidone 120 mundiphara
+Betadine 120 ml solution,iphone xs max (676).JPG,BETADINE,BETADINE,correct,1.0,True,71.7,0,blurry,BETADINE antiseptic solution BAETERI ٧R٤$٧$ FUGI Povidone lodine 10% mundipharma 120ml
+Betadine 120 ml solution,samsung a50 (822).jpg,BETADINE,BETADINE,correct,1.0,False,124.3,270,normal,0 BETADINE antiseptic solution BAGUBR VRUS3S FUNGI 709 Davi one lodine 1201 ٥٥٥٥
+Betadine 120 ml solution,WhatsApp Image 2026-12-10 at 11.26.19 AM (1).jpeg,BETADINE,,retry,0.0,False,20.7,90,blurry,6 0 ة ٣ 00 [ ق [ م ؟ [ ٢ ٦،٤ ٢٠٢ آ٤ ٢،3؟٤٢ ٤٢؛؟٤ 8٤
+Betadine 120 ml solution,WhatsApp Image 2026-12-10 at 11.26.19 AM (2).jpeg,BETADINE,,retry,0.0,False,16.7,0,blurry,  وف وى
+Celebrex 15 capsules,huawei cn (113).jpg,Celebrex,Celebrex,correct,1.0,False,1125.2,0,normal,Pfzer CELEBREX (CELECOXIB) 2oOmg 15 Capsules
+Celebrex 15 capsules,huawei p30 (803).jpg,Celebrex,Celebrex,correct,1.0,False,100.7,90,normal,* 15 CELEBREX 2oomg (CELECOXIB) Capsules Pfizer
+Celebrex 15 capsules,huawei p30 (804).jpg,Celebrex,Celebrex,correct,1.0,False,111.1,270,normal,15 Pfizer CELEBREX (CELECOXIB) 2oomg Capsules
+Celebrex 15 capsules,huawei p30 (806).jpg,Celebrex,Celebrex,correct,1.0,False,87.6,180,blurry,Pfizer CELEBREX (CELECOXIB) 2oOmg 15 Capsules
+Celebrex 15 capsules,huawei p30 (807).jpg,Celebrex,,retry,0.0,False,106.3,180,normal,*  2oomg (CELECOXIB) Capsules 15 Pfizer
+Celebrex 15 capsules,iphone xs max (514).JPG,Celebrex,Celebrex,correct,1.0,False,55.6,180,blurry,CELEBREY Pfizer (CELECOXIB) 2oOmg 15 Capsules
+Celebrex 15 capsules,iphone xs max (515).JPG,Celebrex,Celebrex,correct,1.0,False,67.7,180,blurry,* 75 Pfizer CELEBREX (CELECOXIB) 2oomg Capsules
+Celebrex 15 capsules,WhatsApp Image 2026-12-10 at 9.37.15 AM (1).jpeg,Celebrex,,retry,0.0,False,80.6,0,blurry,سىلىبرىكس * 91
+Celebrex 15 capsules,WhatsApp Image 2026-12-10 at 9.37.15 AM.jpeg,Celebrex,Celebrex,correct,1.0,False,52.6,90,blurry,* ٢ مجم ٥ ١ سيليبريكس ) سيليكوكسيب ( كبسولة ٧|A٢R/S
+Celebrex 15 capsules,WhatsApp Image 2026-12-10 at 9.37.16 AM.jpeg,Celebrex,Celebrex,correct,1.0,False,43.3,180,blurry,* CELEBREX (CELECOXIB) 2oOmg 15 Capsules VIATRIS
+Panadol Cold and Flu Day 24 tablets,WhatsApp Image 2026-12-10 at 9.32.13 AM (1).jpeg,Panadol Cold & Flu Day,,retry,0.6,False,129.3,0,normal,كولد أند فلو بانادول داى فعال لإزالة : انسداد و سيلان الأنف 9 الصداع 0 مجم باراسيتامول ٢٥ مجم هيدروكلوريد 0 مجم فينيل ٢٤قرص مغلف علاج آلام الجسم الحمى كافيين افرين ٥٧٢
+Panadol Cold and Flu Day 24 tablets,WhatsApp Image 2026-12-10 at 9.32.13 AM (2).jpeg,Panadol Cold & Flu Day,Panadol Cold & Flu Day,correct,0.75,False,91.8,90,blurry,"& & & ٥+F ""9 Panadol C0LD FLU HAL=ON DAY ٥es not ؟ effective = Blocked  Headache { : relief from: owsines  runny r  body = nose ache ٢+٥ Fever Phenylephrine } Paracetamol  Caffeine  | 500 mg : Hycroch"
+Panadol Cold and Flu Day 24 tablets,WhatsApp Image 2026-12-10 at 9.32.13 AM (3).jpeg,Panadol Cold & Flu Day,Panadol Cold & Flu Day,correct,0.75,True,25.2,0,blurry,& from: For & runny & body Fever mg 25 m9 Caffeine 5 mg 24 Cws HALEON FLU COLD DA٧ Panadol relief effective nose Blocked ache Headache 500 Paracetamol  Hydrochloride not au5 Phenylephrine TABLETS COAT
+Panadol Cold and Flu Day 24 tablets,WhatsApp Image 2026-12-10 at 9.32.13 AM.jpeg,Panadol Cold & Flu Day,,retry,0.5,False,137.5,0,normal,HALEON C0L٥ & FLU Panadol DAV For effective relief from: Blocked & runny nose Headache & body ache Fever Paracetamol SOO mg Caffeine 25 mg Phenylephrine Hydrochloride 5 mg Cwsin g 24 FILM COATED TABLE
+Panadol Cold and Flu Day 24 tablets,WhatsApp Image 2026-12-10 at 9.32.14 AM (1).jpeg,Panadol Cold & Flu Day,,retry,0.6,False,62.8,270,blurry,أند فلو 9 علاج آلام 9 0 مجم ٢٠٢ ٢٥ =3 كولد بانادول دائ لإزالة : الأنف فعال سيلان الجسم انسداد الصداع الحمى مجم ٥٧٢ مجم باراسيتامول هيدروكلوريد كاميين افرين مغلف فينيل خلراص
+Panadol Cold and Flu Day 24 tablets,WhatsApp Image 2026-12-10 at 9.32.14 AM (2).jpeg,Panadol Cold & Flu Day,,retry,0.5,False,5.0,270,blurry,93  85 بانادول ٩ ٩
+Panadol Cold and Flu Day 24 tablets,WhatsApp Image 2026-12-10 at 9.32.14 AM (3).jpeg,Panadol Cold & Flu Day,Panadol Cold & Flu Day,correct,0.75,True,51.1,90,blurry,& 500 F 0o f 79 ?9 Fiin 07 6 9n 6 ،٤٣ R^ >2w٥4٥ 70«؟ Panadol c0LD Eoch FLU Ponodol  .Tobler  DAY Porocefomor Conioins Coa & Caffeine Phenylephrina 25 Doxoge  مما Warnings Harochlories  Kecp ono Slore 
+Panadol Cold and Flu Day 24 tablets,WhatsApp Image 2026-12-10 at 9.32.14 AM (4).jpeg,Panadol Cold & Flu Day,Panadol Cold & Flu Day,correct,0.75,False,63.0,0,blurry,"& & Fo٢ & 500 ""9 ,15""9 509 24 HAL=ON FLU COLD DAY from:  relief f 3n3d0| nose effective   runny ache  body ة Blocked  Fever Headache Paracetamol  Caffeine = : Hydrochloride  L٤T5 )TABLE Phenylephrine "
+Panadol Cold and Flu Day 24 tablets,WhatsApp Image 2026-12-10 at 9.32.14 AM (5).jpeg,Panadol Cold & Flu Day,,retry,0.5,False,17.1,0,blurry,GOL٥&+ Paradol DNY
+Panadol Cold and Flu Day 24 tablets,WhatsApp Image 2026-12-10 at 9.32.14 AM.jpeg,Panadol Cold & Flu Day,,retry,0.5,False,26.9,0,blurry,فع بانادول دال
+Tareg 80 mg tablets,Tareg_ar_dark2.jpg,Tareg,Tareg,correct,1.0,False,316.2,0,dark(edited),"٨٠ مجم نوفارتس مجم ٨` قالسارتان مضاد لارتفاع ضغط مضاد لمستقبلات أنجيوتنسين 6 223002""641123 عبوة تقويمية ١٤ قرص مغلف تارج  الدم"
+Tareg 80 mg tablets,Tareg_en_dark3.jpg,Tareg,,retry,0.0,True,920.8,0,dark(edited),T2/89 8019 b NOVARTIS Valsaran 80 ng Angjageneasred receptor untagonist Aenhii Haa Cagiales 80 773 Idgvendat 5Bck
+Tareg 80 mg tablets,WhatsApp Image 2026-12-10 at 10.06.00 AM.jpeg,Tareg,Tareg,correct,1.0,False,206.9,0,normal,"٨٠ مجم نوفارتس ٨٠ قالسارتان ضغط مضاد مضاد لمستقبلات 6 223002""641123 عبوة تقويمية مغلف ١٤ تارج مجم لارتفاع  الدم  أنجيوت تنسين قرص"
+Tareg 80 mg tablets,WhatsApp Image 2026-12-10 at 10.06.01 AM (1).jpeg,Tareg,,retry,0.0,True,114.1,0,normal,T٥[&9 80 09 b NOVARTIS Valsartan 80 mg Angioeerinsireceptor antagonist 14 film coated tablets 80 mg Calendar pack
+Tareg 80 mg tablets,WhatsApp Image 2026-12-10 at 10.06.01 AM (2).jpeg,Tareg,,retry,0.0,False,13.6,0,blurry, نومارنس نارع ووممم نتج
+Tareg 80 mg tablets,WhatsApp Image 2026-12-10 at 10.06.01 AM (3).jpeg,Tareg,,retry,0.0,False,130.9,90,normal,1؛ ٨٠ مه نرت نوارىس ق
+Tareg 80 mg tablets,WhatsApp Image 2026-12-10 at 10.06.01 AM (4).jpeg,Tareg,,retry,0.0,False,73.8,90,blurry,؟ 8 ؟ 9 ; ٧٥
+Tareg 80 mg tablets,WhatsApp Image 2026-12-10 at 10.06.01 AM (5).jpeg,Tareg,,retry,0.0,False,206.6,180,normal,"١٦ ٨٠ ٨ 0 نوفارتس مضاد مضاد لارتفاع , لمستقبلات ضغط 3 ح 7 3 تنسين 5 قالسارتان مغلف مجم مجم 641123"" عبوة تقويمية 223002"""
+Tareg 80 mg tablets,WhatsApp Image 2026-12-10 at 10.06.01 AM.jpeg,Tareg,,retry,0.0,True,109.2,180,normal,"'T٥٢89 80 ٨٥  NOVARTIS Valsartan 80 mg Antihypertensive , Angiotensin Il receptor antagonist Calendar 14 film coated tablets 80 mg pack"
+Tareg 80 mg tablets,WhatsApp Image 2026-12-10 at 10.06.02 AM (1).jpeg,Tareg,Tareg,correct,1.0,False,95.6,270,blurry,"٨٠ نوفارتس ٨٠ مجم قالسارتان ضغط مضاد الدم مضاد لمستقبلات 6 223002""641123' ١٤ مغلف ة تقويمية تارج مجم لارتفاع  انجيو ن تنسين قرص عبو"
