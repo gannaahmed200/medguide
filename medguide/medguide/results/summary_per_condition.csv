@@ -1,0 +1,4 @@
+﻿cond,total,correct,wrong,retry,correct %,wrong %,retry %
+blurry,21,13,0,8,61.9,0.0,38.1
+dark(edited),2,1,0,1,50.0,0.0,50.0
+normal,169,151,0,18,89.3,0.0,10.7
